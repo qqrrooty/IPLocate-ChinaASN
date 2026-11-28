@@ -1,6 +1,6 @@
 # CN 的 ASN 信息
-# 最后更新： CST 2026-11-28 08:22:14.355Z
-# ASN: 1138
+# 最后更新： CST 2026-11-29 06:41:20.800Z
+# ASN: 1136
 # 来源 IPLocate.io（https://iplocate.io），由 qqrrooty 制作。
 
 IP-ASN,149511 // "Yamu Technologies Co.
@@ -193,11 +193,10 @@ IP-ASN,209300 // Wende Tan
 IP-ASN,203309 // Liangyi Ma
 IP-ASN,212532 // XIAO YANG WEN RUI
 IP-ASN,203991 // Hainan Jinzhao Biotechnology Co. Ltd.
-IP-ASN,151673 // Chen Xinyu
-IP-ASN,215502 // Xing Qingyu
 IP-ASN,204211 // "Shanghai Yingyun Network Technology Co.
 IP-ASN,218668 // XU YINUO
 IP-ASN,213605 // Haoran Liu
+IP-ASN,215502 // Xing Qingyu
 IP-ASN,135671 // RBB InfoTech
 IP-ASN,133846 // IMLONGHAO
 IP-ASN,7721 // Qin Cloud Networks
@@ -342,6 +341,7 @@ IP-ASN,137806 // WMGS Consulting (Shenzhen) Co.Ltd
 IP-ASN,137801 // "AIPO Cloud (Guizhou) Technology Co.
 IP-ASN,137798 // "5/F
 IP-ASN,63654 // BEIJING NETEAST TECHNOLOGIES CORPORATION LTD
+IP-ASN,136250 // ZhongShanShi QiYi HuDong WangLuoKeJi Ltd
 IP-ASN,137788 // Shanxi Beacon Cloudscape
 IP-ASN,137715 // GTJA Securities
 IP-ASN,138029 // "Shen Zhen Hu Lian Xian Feng Technology Co.
@@ -502,7 +502,6 @@ IP-ASN,151284 // AS151284-69
 IP-ASN,135426 // ZTE Corporation
 IP-ASN,151277 // China Internet Network Information Center
 IP-ASN,151245 // China Internet Network Information Center
-IP-ASN,136250 // ZhongShanShi QiYi HuDong WangLuoKeJi Ltd
 IP-ASN,153726 // "Shanghai Huiduan Technology Co.
 IP-ASN,153725 // Tenonet (Hangzhou) Co Ltd
 IP-ASN,137264 // Wingmark Matrix (Wuhan) Computer Systems Co Ltd
@@ -512,7 +511,6 @@ IP-ASN,38027 // "Information Center
 IP-ASN,141776 // Baoshuo Network
 IP-ASN,151823 // China Telecom
 IP-ASN,56019 // "Beijing CNISP Technology Co.
-IP-ASN,218110 // KING HEI KWOK
 IP-ASN,134417 // Nanjing
 IP-ASN,24376 // Yahoo Inc.
 IP-ASN,134421 // Yunnan Telecom
@@ -899,6 +897,7 @@ IP-ASN,145596 // AS145596-387
 IP-ASN,145597 // AS145597-388
 IP-ASN,145633 // AS145633-424
 IP-ASN,145674 // AS145674-465
+IP-ASN,145686 // AS145686-477
 IP-ASN,137726 // China Petroleum & Chemical Corporation
 IP-ASN,45275 // BII Group Holdings Ltd
 IP-ASN,140852 // China Telecom
@@ -1133,7 +1132,6 @@ IP-ASN,213782 // Chang Xin
 IP-ASN,210176 // Haoyi Xiang
 IP-ASN,207299 // "Zhijiang Zangque Trading Co.
 IP-ASN,205369 // LI YIRAN
-IP-ASN,201944 // Haoran Liu
 IP-ASN,201705 // Xinrun Li
 IP-ASN,219078 // CHENG JIZHONG
 IP-ASN,219016 // Zizhao Wang trading as Atelier Miku

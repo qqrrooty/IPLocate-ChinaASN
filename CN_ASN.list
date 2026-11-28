@@ -1,6 +1,6 @@
 # CN 的 ASN 信息
-# 最后更新： CST 2026-11-28 08:22:14.355Z
-# ASN: 1138
+# 最后更新： CST 2026-11-29 06:41:20.800Z
+# ASN: 1136
 # 来源 IPLocate.io（https://iplocate.io），由 qqrrooty 制作。
 
 IP-ASN,149511,no-resolve
@@ -193,11 +193,10 @@ IP-ASN,209300,no-resolve
 IP-ASN,203309,no-resolve
 IP-ASN,212532,no-resolve
 IP-ASN,203991,no-resolve
-IP-ASN,151673,no-resolve
-IP-ASN,215502,no-resolve
 IP-ASN,204211,no-resolve
 IP-ASN,218668,no-resolve
 IP-ASN,213605,no-resolve
+IP-ASN,215502,no-resolve
 IP-ASN,135671,no-resolve
 IP-ASN,133846,no-resolve
 IP-ASN,7721,no-resolve
@@ -342,6 +341,7 @@ IP-ASN,137806,no-resolve
 IP-ASN,137801,no-resolve
 IP-ASN,137798,no-resolve
 IP-ASN,63654,no-resolve
+IP-ASN,136250,no-resolve
 IP-ASN,137788,no-resolve
 IP-ASN,137715,no-resolve
 IP-ASN,138029,no-resolve
@@ -502,7 +502,6 @@ IP-ASN,151284,no-resolve
 IP-ASN,135426,no-resolve
 IP-ASN,151277,no-resolve
 IP-ASN,151245,no-resolve
-IP-ASN,136250,no-resolve
 IP-ASN,153726,no-resolve
 IP-ASN,153725,no-resolve
 IP-ASN,137264,no-resolve
@@ -512,7 +511,6 @@ IP-ASN,38027,no-resolve
 IP-ASN,141776,no-resolve
 IP-ASN,151823,no-resolve
 IP-ASN,56019,no-resolve
-IP-ASN,218110,no-resolve
 IP-ASN,134417,no-resolve
 IP-ASN,24376,no-resolve
 IP-ASN,134421,no-resolve
@@ -899,6 +897,7 @@ IP-ASN,145596,no-resolve
 IP-ASN,145597,no-resolve
 IP-ASN,145633,no-resolve
 IP-ASN,145674,no-resolve
+IP-ASN,145686,no-resolve
 IP-ASN,137726,no-resolve
 IP-ASN,45275,no-resolve
 IP-ASN,140852,no-resolve
@@ -1133,7 +1132,6 @@ IP-ASN,213782,no-resolve
 IP-ASN,210176,no-resolve
 IP-ASN,207299,no-resolve
 IP-ASN,205369,no-resolve
-IP-ASN,201944,no-resolve
 IP-ASN,201705,no-resolve
 IP-ASN,219078,no-resolve
 IP-ASN,219016,no-resolve
