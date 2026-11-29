@@ -1,6 +1,6 @@
 # CN 的 ASN 信息
-# 最后更新： CST 2026-11-29 06:41:20.800Z
-# ASN: 1136
+# 最后更新： CST 2026-11-30 07:00:00.889Z
+# ASN: 1139
 # 来源 IPLocate.io（https://iplocate.io），由 qqrrooty 制作。
 
 payload:
@@ -194,10 +194,11 @@ payload:
   - IP-ASN,203309,no-resolve
   - IP-ASN,212532,no-resolve
   - IP-ASN,203991,no-resolve
+  - IP-ASN,151673,no-resolve
+  - IP-ASN,215502,no-resolve
   - IP-ASN,204211,no-resolve
   - IP-ASN,218668,no-resolve
   - IP-ASN,213605,no-resolve
-  - IP-ASN,215502,no-resolve
   - IP-ASN,135671,no-resolve
   - IP-ASN,133846,no-resolve
   - IP-ASN,7721,no-resolve
@@ -416,7 +417,6 @@ payload:
   - IP-ASN,148969,no-resolve
   - IP-ASN,139874,no-resolve
   - IP-ASN,59011,no-resolve
-  - IP-ASN,131539,no-resolve
   - IP-ASN,45113,no-resolve
   - IP-ASN,132225,no-resolve
   - IP-ASN,59223,no-resolve
@@ -785,6 +785,7 @@ payload:
   - IP-ASN,142664,no-resolve
   - IP-ASN,142690,no-resolve
   - IP-ASN,142749,no-resolve
+  - IP-ASN,142752,no-resolve
   - IP-ASN,142802,no-resolve
   - IP-ASN,142944,no-resolve
   - IP-ASN,142983,no-resolve
@@ -817,6 +818,7 @@ payload:
   - IP-ASN,143703,no-resolve
   - IP-ASN,143751,no-resolve
   - IP-ASN,143809,no-resolve
+  - IP-ASN,143828,no-resolve
   - IP-ASN,143878,no-resolve
   - IP-ASN,143888,no-resolve
   - IP-ASN,143891,no-resolve
@@ -1133,6 +1135,7 @@ payload:
   - IP-ASN,210176,no-resolve
   - IP-ASN,207299,no-resolve
   - IP-ASN,205369,no-resolve
+  - IP-ASN,201944,no-resolve
   - IP-ASN,201705,no-resolve
   - IP-ASN,219078,no-resolve
   - IP-ASN,219016,no-resolve

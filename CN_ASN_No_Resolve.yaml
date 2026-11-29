@@ -1,6 +1,6 @@
 # CN 的 ASN 信息
-# 最后更新： CST 2026-11-29 06:41:20.800Z
-# ASN: 1136
+# 最后更新： CST 2026-11-30 07:00:00.889Z
+# ASN: 1139
 # 来源 IPLocate.io（https://iplocate.io），由 qqrrooty 制作。
 
 payload:
@@ -194,10 +194,11 @@ payload:
   - IP-ASN,203309
   - IP-ASN,212532
   - IP-ASN,203991
+  - IP-ASN,151673
+  - IP-ASN,215502
   - IP-ASN,204211
   - IP-ASN,218668
   - IP-ASN,213605
-  - IP-ASN,215502
   - IP-ASN,135671
   - IP-ASN,133846
   - IP-ASN,7721
@@ -416,7 +417,6 @@ payload:
   - IP-ASN,148969
   - IP-ASN,139874
   - IP-ASN,59011
-  - IP-ASN,131539
   - IP-ASN,45113
   - IP-ASN,132225
   - IP-ASN,59223
@@ -785,6 +785,7 @@ payload:
   - IP-ASN,142664
   - IP-ASN,142690
   - IP-ASN,142749
+  - IP-ASN,142752
   - IP-ASN,142802
   - IP-ASN,142944
   - IP-ASN,142983
@@ -817,6 +818,7 @@ payload:
   - IP-ASN,143703
   - IP-ASN,143751
   - IP-ASN,143809
+  - IP-ASN,143828
   - IP-ASN,143878
   - IP-ASN,143888
   - IP-ASN,143891
@@ -1133,6 +1135,7 @@ payload:
   - IP-ASN,210176
   - IP-ASN,207299
   - IP-ASN,205369
+  - IP-ASN,201944
   - IP-ASN,201705
   - IP-ASN,219078
   - IP-ASN,219016
